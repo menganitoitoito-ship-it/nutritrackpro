@@ -1,0 +1,48 @@
+{
+  "id": "./",
+  "name": "NutriTrack Pro",
+  "short_name": "NutriTrack",
+  "description": "Control calorico, macros, micronutrientes, composicion corporal y recomendaciones nutricionales.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone"],
+  "orientation": "portrait",
+  "background_color": "#f6f7f2",
+  "theme_color": "#1f8a5b",
+  "prefer_related_applications": false,
+  "categories": ["health", "fitness", "lifestyle"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Registrar alimento",
+      "short_name": "Alimento",
+      "url": "./index.html?section=today"
+    },
+    {
+      "name": "Ver analisis",
+      "short_name": "Analisis",
+      "url": "./index.html?section=analysis"
+    }
+  ]
+}
